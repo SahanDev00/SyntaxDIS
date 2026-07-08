@@ -1,0 +1,15 @@
+discord.py 
+python-dotenv 
+requests 
+Pillow 
+langchain 
+langchain-classic 
+langchain-community 
+langchain-groq 
+langchain-chroma 
+chromadb 
+fastembed 
+pypdf 
+tavily-python 
+langchain-chroma
+asyncio
